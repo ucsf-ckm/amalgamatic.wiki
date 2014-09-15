@@ -1,1 +1,1 @@
-Welcome to the amalgamatic wiki!
+* [How we do a release]
