@@ -12,7 +12,7 @@ So the release process checklist goes like this:
 
 * Make sure any issues that are still open are not associated with the current milestone
 * Mark the current milestone as closed
-* Run mdchangelog --no-prolog --no-orphan-issues --overwrite from the root of your project and commit the new CHANGELOG.md
+* Run `mdchangelog --no-prologue --no-orphan-issues --overwrite` from the root of your project and commit the new CHANGELOG.md
 * Run npm version [major|minor|patch] to increment the version in your package.json and automatically create a new commit and tag (make sure the new version matches the milestone you just closed)
 * Run git push origin master && git push origin --tags
 * Run npm publish
