@@ -1,10 +1,10 @@
 * There must always be a milestone representing the next version to be released. 
 
-For sanity's sake, it's assumed that the next version will be a patch release (i.e. if 6.7.0 is released the new milestone created will be "6.7.1"). If it's determined later that the new version should be a major or minor, edit the milestone's title and the paper trail is maintained. When a version is released, mark the milestone as closed and make a new milestone for the next version (i.e. "6.7.2"). This makes sure that when a release is made the milestone accurately documents all of the changes that were made as a result of that version.
+Assumed the next version will be a patch release (so if 6.7.0 is released, the new milestone created will be "6.7.1"). If it's determined later that the new version should be a major or minor, edit the milestone's title and the paper trail is maintained. When a version is released, mark the milestone as closed and make a new milestone for the next version (i.e. "6.7.2"). This makes sure that when a release is made the milestone accurately documents all of the changes that were made as a result of that version.
 
 * Every change in functionality or bug fix must have an issue associated with it, and the commit related to the issue should mention the issue number (for example, put "for #35" or "closes #35" in your commit message). 
 
-Those issues, as I'm sure you've guessed, must also be associated with the milestone representing the next release.
+Those issues must also be associated with the milestone representing the next release.
 
 Along with being documented in GitHub issues, this also allows us to use the tool mdchangelog to automatically create and maintain a CHANGELOG.md.
 
