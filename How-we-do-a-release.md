@@ -14,7 +14,7 @@ So the release process checklist goes like this:
 * Mark the current milestone as closed
 * Run `mdchangelog --no-prologue --no-orphan-issues --overwrite` from the root of your project **on the master branch** and commit the new CHANGELOG.md
 * Run `npm version [major|minor|patch]` to increment the version in your package.json and automatically create a new commit and tag (make sure the new version matches the milestone you just closed)
-* Run `git push origin master && git push origin --tags`
+* Run `git push origin master --tags`
 * Run `npm publish`
 * Create a new milestone representing the next version to be released (increment the patch level)
 
