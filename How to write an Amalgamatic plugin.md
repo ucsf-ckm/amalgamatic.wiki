@@ -26,8 +26,9 @@ var data = {
     data: [
             {name: 'label for first search result', url: 'URL for first search result'},
             {name: 'label for second search result', url: 'URL for second search result'}
-            ....
+            ...
           ]
+};
 ````
 
 You can also add additional optional data to either individual records in your `data.data` array (e.g., a relevancy score for the result) or in the `data` object for things that apply to the entire result set (e.g., if only 10 results are returned but you want to indicate that there were 1024 results found, that's a good place to do it).
