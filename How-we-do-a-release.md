@@ -1,6 +1,19 @@
-* There must always be a milestone representing the next version to be released. 
+## TL;DR:
 
-Assumed the next version will be a patch release (so if 6.7.0 is released, the new milestone created will be "6.7.1"). If it's determined later that the new version should be a major or minor, edit the milestone's title and the paper trail is maintained. When a version is released, mark the milestone as closed and make a new milestone for the next version (i.e. "6.7.2"). This makes sure that when a release is made the milestone accurately documents all of the changes that were made as a result of that version.
+* Make sure any issues that are still open are not associated with the current milestone
+* Mark the current milestone as closed
+* Run `mdchangelog --no-prologue --no-orphan-issues --overwrite` from the root of your project **on the master branch** and commit the new CHANGELOG.md
+* Run `npm version [major|minor|patch]` to increment the version in your package.json and automatically create a new commit and tag (make sure the new version matches the milestone you just closed)
+* Run `git push origin master --tags`
+* Run `npm publish`
+
+## Some details
+
+There must always be a milestone representing the next version to be released. 
+
+Assumed the next version will be a patch release (so if 6.7.0 is released, the new milestone created will be "6.7.1"). If it's determined later that the new version should be a major or minor, edit the milestone's title and the paper trail is maintained. 
+
+When a version is released, mark the milestone as closed and make a new milestone for the next version (e.g. "6.7.2").
 
 * Every change in functionality or bug fix must have an issue associated with it, and the commit related to the issue should mention the issue number (for example, put "for #35" or "closes #35" in your commit message). 
 
